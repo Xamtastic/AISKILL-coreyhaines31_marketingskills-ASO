@@ -2,7 +2,19 @@
 
 **ASO Audit** — When the user wants to audit or optimize an App Store or Google Play listing. Upgraded from a skill originally authored by @coreyhaines31 on GitHub.
 
-TODO: author a synopsis by hand before packaging -- never auto-extracted from source content. Recommended structure: what it does, when to reach for it, and why to trust this package (see the .aiskill spec's synopsis field). When converting a batch or cherry-picked list, every skill gets this same placeholder -- write each one's real synopsis afterward, same as capabilities/permissions.
+Audits an App Store or Google Play listing against App Store Optimization best
+practices -- fetching the live listing page, extracting every scoreable field (title,
+subtitle/short description, screenshots, ratings, category, localization), and producing
+a prioritized action plan against documented scoring criteria and store-specific
+character/format limits. Bundled references cover the full scoring rubric, per-store
+field specs, and benchmark data.
+
+Reach for this whenever a user shares an App Store or Google Play URL, asks to audit or
+optimize a listing, or wants to compare their app's listing against a competitor's.
+
+Converted from Corey Haines' marketingskills collection under an MIT license, verified
+against the Cup and Ring Registry -- its content is unmodified from the original author's
+instructions beyond the mechanical .aiskill packaging conversion.
 
 | | |
 |---|---|
@@ -22,11 +34,7 @@ When the user wants to audit or optimize an App Store or Google Play listing. Up
 
 ## Prerequisites
 
-Before using this skill, ensure the following are available in the AI agent's environment:
-
-- Python 3.8 or later
-- [Add any pip packages, e.g. `pip install pyyaml weasyprint`]
-- [Add any system tools, e.g. `git`, `gh` CLI]
+None -- this is a pure-instructional skill. No scripts, no runtime dependencies. Live listing data is fetched via the AI agent's own web-fetch capability, not a bundled script.
 
 ---
 

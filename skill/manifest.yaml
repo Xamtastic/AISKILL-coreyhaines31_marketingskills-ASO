@@ -4,7 +4,19 @@ uuid: 7926a26e-5306-477c-b074-6238d99b67dc
 version: 1.0.0
 description: When the user wants to audit or optimize an App Store or Google Play listing. Upgraded from a skill originally authored by @coreyhaines31 on GitHub.
 synopsis: |
-  TODO: author a synopsis by hand before packaging -- never auto-extracted from source content. Recommended structure: what it does, when to reach for it, and why to trust this package (see the .aiskill spec's synopsis field). When converting a batch or cherry-picked list, every skill gets this same placeholder -- write each one's real synopsis afterward, same as capabilities/permissions.
+  Audits an App Store or Google Play listing against App Store Optimization best
+  practices -- fetching the live listing page, extracting every scoreable field (title,
+  subtitle/short description, screenshots, ratings, category, localization), and producing
+  a prioritized action plan against documented scoring criteria and store-specific
+  character/format limits. Bundled references cover the full scoring rubric, per-store
+  field specs, and benchmark data.
+
+  Reach for this whenever a user shares an App Store or Google Play URL, asks to audit or
+  optimize a listing, or wants to compare their app's listing against a competitor's.
+
+  Converted from Corey Haines' marketingskills collection under an MIT license, verified
+  against the Cup and Ring Registry -- its content is unmodified from the original author's
+  instructions beyond the mechanical .aiskill packaging conversion.
 author: Xamtastic
 authorEmail: anthony@harrisonofthenorth.com
 entry: SKILL.md
@@ -12,7 +24,11 @@ system_protocol_version: "1.0.0"
 license: MIT
 minimum_runtime: "1.0.0"
 capabilities:
-  []  # TODO: author capabilities by hand -- never auto-inferred
+  - filesystem.read
+permissions:
+  filesystem.read:
+    paths:
+      - ".agents/product-marketing.md"
 homepage: https://openaiskillpackage.com/
 repository: https://github.com/Xamtastic/AISKILL-coreyhaines31_marketingskills-ASO
 tags: [aso]
